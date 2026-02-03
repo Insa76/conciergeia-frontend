@@ -1,0 +1,173 @@
+.pos-layout {
+  display: flex;
+  height: 100vh;
+  background: #0f172a;
+  color: white;
+}
+
+.left {
+  flex: 3;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 16px;
+}
+
+.product-btn {
+  background: #1e293b;
+  border: none;
+  border-radius: 16px;
+  font-size: 20px;
+  padding: 24px;
+  cursor: pointer;
+}
+
+.product-btn:hover {
+  background: #334155;
+}
+
+.cart {
+  flex: 1;
+  background: #111827;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.items {
+  flex: 1;
+  overflow: auto;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.total {
+  font-size: 28px;
+  margin: 20px 0;
+}
+
+.charge {
+  background: #22c55e;
+  border: none;
+  padding: 18px;
+  font-size: 22px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.clear {
+  background: #ef4444;
+  border: none;
+  padding: 14px;
+  border-radius: 12px;
+}
+
+.scanner input {
+  width: 100%;
+  font-size: 20px;
+  padding: 14px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+.categories {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.categories button {
+  background: #1e293b;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 10px;
+}
+
+.categories button.active {
+  background: #22c55e;
+  color: black;
+}
+
+.search {
+  font-size: 18px;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  width: 100%;
+}
+
+/* overlay éxito */
+.success-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.success-box {
+  background: #22c55e;
+  padding: 60px;
+  border-radius: 20px;
+  font-size: 32px;
+  text-align: center;
+}
+
+/* carrito */
+.cart-panel {
+  background: #111827;
+  padding: 16px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cart-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.remove-btn {
+  background: #ef4444;
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+
+.charge-btn {
+  background: #22c55e;
+  padding: 16px;
+  font-size: 20px;
+  border-radius: 12px;
+}
+
+.cancel-btn {
+  background: #ef4444;
+  padding: 12px;
+  border-radius: 12px;
+}
+
+.total {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.guest-badge{
+  margin:10px 0;
+  padding:8px 12px;
+  background:#1f2937;
+  border-radius:8px;
+}

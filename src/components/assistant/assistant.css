@@ -1,0 +1,51 @@
+.assistant-fab {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--primary);
+  font-size: 26px;
+}
+
+.assistant-box {
+  position: fixed;
+  bottom: 90px;
+  right: 20px;
+  width: 320px;
+  height: 420px;
+  background: var(--bg-surface);
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.assistant-messages {
+  flex:1;
+  overflow:auto;
+  padding: 10px;
+}
+
+.msg {
+  margin: 6px 0;
+  padding: 8px 10px;
+  border-radius: 12px;
+}
+
+.msg.user {
+  background: var(--primary);
+  color:black;
+  align-self:flex-end;
+}
+
+.msg.bot {
+  background: #334155;
+}
+
+.assistant-input input {
+  width:100%;
+  padding:10px;
+  background:var(--bg-soft);
+  border:none;
+}

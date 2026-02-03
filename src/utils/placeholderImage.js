@@ -1,0 +1,2 @@
+// src/utils/placeholderImage.js
+export const placeholderImage = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB4AAAAeCAYAAAA7MK6iAAAAv0lEQVRIie2UQQrAIAwEc1H+/7/0nQyAFe8iqb5pQqjTgXw1I7k8gA3t8w1wBvI7E8GxgQY4Fq01JUqA2gGLFrkYvLw5QwAYzjK0cm+E9UoIcCq9tQEEyiyjQZG8A8wFh3e4LM9yQxQES8DJKH1o8p1oJ1V2j2pGZ4vPi2kYaQb6QfUuP4h2Wl6UlfT+QAAAABJRU5ErkJggg==";

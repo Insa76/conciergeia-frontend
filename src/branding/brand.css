@@ -1,0 +1,26 @@
+/* tipografía más premium */
+body {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  letter-spacing: 0.2px;
+}
+
+/* cards más elegantes */
+.card {
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255,255,255,0.04);
+}
+
+/* hover más suave */
+button {
+  transition: 0.15s ease;
+}
+
+/* splash */
+.splash {
+  height: 100vh;
+  display: grid;
+  place-items: center;
+  gap: 12px;
+  background: var(--bg-main);
+  opacity: 0.85;
+}

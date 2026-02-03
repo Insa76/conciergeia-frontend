@@ -1,0 +1,104 @@
+/* pantalla completa */
+.kiosk-shell {
+  height: 100vh;
+  width: 100vw;
+  background: var(--bg-main);
+  padding: 18px;
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+}
+
+/* =========================
+   BOTONES TÁCTILES GIGANTES
+========================= */
+
+.kiosk-btn {
+  min-height: 70px;
+  font-size: 22px;
+  border-radius: 18px;
+  font-weight: 700;
+}
+
+.kiosk-btn-big {
+  min-height: 90px;
+  font-size: 26px;
+}
+
+/* =========================
+   GRID PRODUCTOS
+========================= */
+
+.kiosk-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 14px;
+}
+
+.product-btn {
+  background: var(--bg-surface);
+  border-radius: 18px;
+  padding: 22px;
+
+  font-size: 18px;
+  font-weight: 600;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  min-height: 100px;
+
+  transition: .1s;
+}
+
+.product-btn:active {
+  transform: scale(0.96);
+  background: var(--primary);
+  color: black;
+}
+
+/* =========================
+   CARRITO GRANDE
+========================= */
+
+.cart-panel {
+  font-size: 18px;
+}
+
+.charge-btn {
+  min-height: 90px;
+  font-size: 26px;
+}
+
+/* =========================
+   INPUTS GRANDES
+========================= */
+
+input, select {
+  font-size: 18px;
+  padding: 14px;
+}
+
+.cart {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.items {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.kiosk-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 18px;
+  padding: 10px 0;
+}
+
+.charge {
+  margin-top: 8px;
+}
