@@ -6,7 +6,7 @@ import DashboardLayout from "./layout/DashboardLayout";
 import Splash from "./branding/Splash";
 
 /* Pages */
-import Login from "./pages/Login/Login";
+import Login from "./pages/Login/login.jsx";
 import DashboardPage from "./pages/Dashboard/DashboardPage";
 import POSPage from "./pages/POS/POSPage";
 import CheckinPage from "./pages/Checkin/CheckinPage";
